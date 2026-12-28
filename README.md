@@ -9,8 +9,8 @@ models.
 ## Background
 
 - **Music and New Technologies** (*Musica e Nuove Tecnologie*), Conservatorio "Luigi Cherubini",
-  Florence, Italy, 2008–2011: Max/MSP and Pure Data programming, digital signal processing,
-  electroacoustic composition, interactive installations.
+  Florence, Italy, 2008–2013 (coursework 2008–2011, thesis 2013): Max/MSP and Pure Data
+  programming, digital signal processing, electroacoustic composition, interactive installations.
 - **Fourteen years with Gen Rosso** (Italy, 2004–2017), an international performing-arts company:
   project management of international artistic and educational productions, live sound and
   multimedia.
