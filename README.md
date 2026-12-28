@@ -25,7 +25,7 @@ models.
 
 [![CI](https://github.com/jomagalo74/sound-programming/actions/workflows/ci.yml/badge.svg)](https://github.com/jomagalo74/sound-programming/actions/workflows/ci.yml)
 
-- **128 original Max/MSP and Pure Data patches** from my conservatory years: filters, phase and
+- **132 original Max/MSP and Pure Data patches** from my conservatory years: filters, phase and
   channel vocoders, granular sampling, sound freeze, a modular mixer, four-speaker spatialization
   and an Arduino accelerometer instrument.
 - **Python reference implementations** of those techniques, with unit tests and rendered demos.
