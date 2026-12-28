@@ -1,38 +1,51 @@
 # José Manuel García López
 
-**Audio Engineering · Music Technology · Media Programming · AI Evaluation**
+**Audio Engineering · Media Programming · DSP · AI Evaluation**
 
-I work at the intersection of sound, creative technology and artificial intelligence, combining international professional experience in audio with academic training in computer music and hands-on AI evaluation.
+I work where sound, programming and AI evaluation meet: a diploma in computer music, years of
+international artistic production and live sound, and current work training and evaluating AI
+models.
 
-## Professional background
+## Background
 
-- Music and New Technologies studies at the Conservatorio di Firenze, Italy.
-- Fourteen years of international professional experience with Gen Rosso, including live sound and multimedia production.
-- Experience in music composition, audio production, electroacoustic music and audiovisual workflows.
-- Professional experience in AI training and evaluation.
+- **Music and New Technologies** (*Musica e Nuove Tecnologie*), Conservatorio "Luigi Cherubini",
+  Florence, Italy, 2008–2011: Max/MSP and Pure Data programming, digital signal processing,
+  electroacoustic composition, interactive installations.
+- **Fourteen years with Gen Rosso** (Italy, 2004–2017), an international performing-arts company:
+  project management of international artistic and educational productions, live sound and
+  multimedia.
+- **Freelance live sound engineer** and electroacoustic music producer.
+- **Technical industrial engineer** (University of Seville) with a postgraduate in project
+  management (UTN, 2024).
+- **AI training and evaluation** as a freelance expert since 2026.
 
-## Technical interests and experience
+## Featured repository
 
-| Area | Focus |
+### [sound-programming](https://github.com/jomagalo74/sound-programming)
+
+[![CI](https://github.com/jomagalo74/sound-programming/actions/workflows/ci.yml/badge.svg)](https://github.com/jomagalo74/sound-programming/actions/workflows/ci.yml)
+
+- **128 original Max/MSP and Pure Data patches** from my conservatory years: filters, phase and
+  channel vocoders, granular sampling, sound freeze, a modular mixer, four-speaker spatialization
+  and an Arduino accelerometer instrument.
+- **Python reference implementations** of those techniques, with unit tests and rendered demos.
+- **Media tooling**: `patch-inspector`, a static analyzer for Pd/Max patches, and `media-qa`,
+  pass/fail checks for rendered audio (clipping, DC offset, dropouts, format) and video (frame
+  rate, resolution, audio/video sync).
+- CI on every push runs all tests, renders every demo and checks the output files.
+
+## Skills
+
+| Area | Tools and focus |
 | --- | --- |
-| Audio engineering | Live sound, recording, editing, mixing and critical listening |
-| Audio programming | Max/MSP, Pure Data, visual dataflow programming |
-| Digital signal processing | Synthesis, filtering, spectral processing and spatial audio |
-| Creative technology | Interactive sound systems and multimedia production |
-| AI evaluation | Technical assessment, quality criteria and model evaluation |
-
-## Selected portfolio
-
-- [Sound Programming](https://github.com/jomagalo74/sound-programming) — an evolving collection of audio programming projects, technical documentation and digital signal processing studies.
-
-## Current development
-
-I am revisiting my original computer music projects, documenting their technical foundations and exploring how these techniques can be implemented in modern Python-based audio processing and reproducible media validation workflows.
-
-My interests include the development and evaluation of media tools, reference implementations, automated technical checks and AI-assisted creative technologies.
+| Audio engineering | Live sound, recording, editing, mixing, critical listening; Logic Pro |
+| Audio programming | Max/MSP, Pure Data, Python (NumPy, SciPy) |
+| DSP | Filters, synthesis, spectral processing (STFT, vocoders), granular, spatial audio |
+| Media pipelines | FFmpeg/ffprobe, automated media QA, reproducible test fixtures |
+| AI evaluation | Rubric-based assessment of model output, technical task design, quality criteria |
 
 ## Languages
 
-Spanish · Italian · English
+Spanish (native) · Italian · English · Portuguese
 
 Based in Buenos Aires, Argentina.
